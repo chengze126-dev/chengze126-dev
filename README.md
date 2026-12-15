@@ -62,13 +62,13 @@ width="100%"
 ## 📈 Recent Development Activity
 
 <!-- RECENT_ACTIVITY_START -->
+- **2026-12-07** — chore: refresh profile and social drafts
 - **2026-11-30** — chore: refresh profile and social drafts
 - **2026-11-23** — chore: refresh profile and social drafts
 - **2026-11-16** — chore: refresh profile and social drafts
 - **2026-11-09** — chore: refresh profile and social drafts
 - **2026-11-02** — chore: refresh profile and social drafts
 - **2026-10-26** — chore: refresh profile and social drafts
-- **2026-10-19** — chore: refresh profile and social drafts
 - **2026-10-19** — chore: refresh profile and social drafts
 <!-- RECENT_ACTIVITY_END -->
 
